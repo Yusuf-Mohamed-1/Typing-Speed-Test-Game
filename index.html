@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing Speed Test Game</title>
+    <link rel="stylesheet" href="css/main.css" />
+  </head>
+  <body>
+    <div class="game">
+      <div class="name">Typing Speed Test Game</div>
+      <div class="container">
+        <div class="message">
+          You Are Playing On
+          <span class="lvl"></span> Level & You Have
+          <span class="seconds"></span> Seconds To Type The Word
+        </div>
+        <form action="">
+          <div>
+            <input
+              id="easy"
+              type="radio"
+              name="lvl"
+              value="Easy"
+              data-val="0"
+              checked
+            />
+            <label for="easy">Easy</label>
+          </div>
+          <div>
+            <input
+              id="normal"
+              type="radio"
+              name="lvl"
+              value="Normal"
+              data-val="1"
+            />
+            <label for="normal">Normal</label>
+          </div>
+          <div>
+            <input
+              id="hard"
+              type="radio"
+              name="lvl"
+              value="Hard"
+              data-val="2"
+            />
+            <label for="hard">Hard</label>
+          </div>
+        </form>
+        <div class="start">Start Playing</div>
+        <div class="the-word">Start</div>
+        <input type="text" class="input" />
+        <div class="upcoming-words">Words Will Show Here</div>
+        <div class="control">
+          <div class="time">Time Left: <span></span> Seconds</div>
+          <div class="score">
+            Score: <span class="got">0</span> From <span class="total"></span>
+          </div>
+        </div>
+        <div class="again">
+          <p>Play Again</p>
+        </div>
+        <div class="instr">
+          <h3>How To Play:</h3>
+          <p>
+            Type the displayed word before time runs out. The first word gives
+            you an extra +3 seconds to get started. Each correct word increases
+            your score, and higher levels become faster and more challenging.
+            Complete all words to win the game and achieve the highest score
+            possible.
+          </p>
+        </div>
+        <div class="finish"></div>
+      </div>
+    </div>
+    <script src="main.js"></script>
+  </body>
+</html>
